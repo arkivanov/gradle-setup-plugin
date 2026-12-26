@@ -28,7 +28,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.21")
+    compileOnly("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
     compileOnly("com.android.tools.build:gradle:9.1.1")
     compileOnly("org.jetbrains.intellij.plugins:gradle-intellij-plugin:1.17.3")
     compileOnly("org.jetbrains.kotlinx:binary-compatibility-validator:0.18.2")

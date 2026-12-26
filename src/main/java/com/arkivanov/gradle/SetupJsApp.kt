@@ -2,11 +2,11 @@ package com.arkivanov.gradle
 
 import org.gradle.api.Project
 import org.gradle.kotlin.dsl.configure
-import org.jetbrains.kotlin.gradle.dsl.KotlinJsProjectExtension
+import org.jetbrains.kotlin.gradle.dsl.KotlinMultiplatformExtension
 
 fun Project.setupJsApp() {
-    extensions.configure<KotlinJsProjectExtension> {
-        js(IR) {
+    extensions.configure<KotlinMultiplatformExtension> {
+        js {
             browser()
             binaries.executable()
         }
